@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gọi tên học sinh ngẫu nhiên</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="card">
+        <div class="header">
+          <p class="eyebrow">hoana2007-RandName</p>
+          <h1>Gọi tên học sinh</h1>
+          <p class="subtitle">
+            Nhập danh sách tên, mỗi tên cách nhau bằng dấu phẩy. Có thể nhập đầy đủ họ và tên.
+          </p>
+        </div>
+
+        <label class="field-label" for="namesInput">Danh sách tên</label>
+        <textarea
+          id="namesInput"
+          placeholder="Ví dụ: Nguyễn Văn An, Trần Thị Bình, Lê Minh Cường"
+        ></textarea>
+
+        <div class="actions">
+          <button id="drawBtn" type="button">Gọi tên ngẫu nhiên</button>
+          <button id="autoBtn" type="button" class="secondary">Bắt đầu gọi tự động</button>
+          <button id="stopBtn" type="button" class="ghost" disabled>Dừng</button>
+        </div>
+
+        <div class="result-box" aria-live="polite">
+          <p class="result-title">Kết quả</p>
+          <p id="resultName">Chưa có tên nào</p>
+        </div>
+
+        <section class="history-box">
+          <div class="history-header">
+            <p class="result-title">Lịch sử đã gọi</p>
+            <div class="history-actions">
+              <span id="historyCount">0 mục</span>
+              <button id="clearHistoryBtn" type="button" class="ghost small">Xóa lịch sử</button>
+            </div>
+          </div>
+          <ul id="historyList"></ul>
+        </section>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+    <footer class="footer">
+        @2026 hoana2007. All rights reserved. Designed and built by CopilotAI.
+    </footer>
+  </body>
+</html>
